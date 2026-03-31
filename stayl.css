@@ -1,0 +1,190 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: "Cinzel", serif;
+    text-decoration: none;
+}
+
+.seri {
+    width: 100%;
+    height: 800px;
+    background: url(BG\ IMG.png) no-repeat center/cover;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.sariq {
+    font-size: 32px;
+    letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+
+    background: linear-gradient(
+        90deg,
+        #5a3d1a 0%,
+        #c9a55c 20%,
+        #f5d487 40%,
+        #fff2c2 50%,
+        #f5d487 60%,
+        #c9a55c 80%,
+        #5a3d1a 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+.rayt{
+    position: relative;
+    right: 300px;
+}
+.font{
+    font-size: 100px;
+    color: whitesmoke;
+}
+.top{
+    margin-top: 350px;
+    margin-left: 100px;
+}
+.dicc{
+    display: flex;
+    gap: 50px;
+}
+.qoraorqa{
+    width: 100%;
+    height: 788px;
+    background-color: black;
+}
+.fontsariq{
+    font-size: 40px;
+    text-align: center;
+    padding-top: 50px;
+    color: aliceblue;
+}
+.oqqq{
+    color: aliceblue;
+    width: 600px;
+    margin: auto;
+    margin-top: 30px;
+}
+.pasi{
+    position: relative;
+    right: 170px;
+    bottom: 30px;
+}
+.qoraikkior{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    width: 100%;
+    height: 700px;
+    gap: 90px;
+}
+.qora3{
+    width: 100%;
+    height: 500px;
+    background-color: black;
+    text-align: center;
+}
+.oq1{
+    font-size: 48px;
+    color: aliceblue;
+}
+
+.qora4{
+    width: 100%;
+    height: 700px;
+    background-color: black;
+    
+}
+.dic1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.oq2{
+    font-size: 48px;
+    color: aliceblue;
+    margin-left: 300px;
+    margin-top: 40px;
+}
+.pasishnn{
+    position: relative;
+    left: 75px;
+    bottom: 6px;
+}
+.dic2{
+    display: flex;
+    justify-content: center;
+}
+.pash2{
+    position: relative;
+    right: 250px;
+}
+.centr{
+    padding-top: 70px;
+    margin-left: 300px;
+}
+.orqafo33{
+    width: 100%;
+    height: 1400px;
+    background-color: #C8A16E;
+}
+.box{
+    width: 479px;
+    height: 700.61px;
+    border-radius: 50px;
+    background-color: whitesmoke;
+
+}
+.di109{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    margin-top: 20px;
+}
+.cc1{
+    display: flex;
+    gap: 20px;
+}
+.kichikfont{
+    font-size: 16px;
+    padding-left: 50px;
+}
+.gre11{
+    color: gray;
+    font-size: 16px;
+    padding-left: 50px;
+}
+.boxota{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.rasimatrr{
+    background: url(Slide\ 16_9\ -\ 10.jpg) no-repeat center/cover;
+    width: 100%;
+    height: 788px;
+}
+.c123{
+    color: whitesmoke;
+    padding-top: 300px;
+}
+.ohiri{
+    background: url(qq111.jpg) no-repeat center/cover;
+    width: 100%;
+    height: 788px;
+}
+.with3333{
+    width: 1500px;
+    margin: auto;
+}
+.aa22a{
+    
+    
+}
